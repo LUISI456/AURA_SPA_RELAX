@@ -1,0 +1,330 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manicura y Pedicura | AURA SPA & RELAX</title>
+
+    <link rel="stylesheet" href="estilos.css">
+
+    <script src="JS/utilidades.js" defer></script>
+    <script src="JS/principal.js" defer></script>
+    <script src="JS/manicura.js" defer></script>
+</head>
+
+<body class="pagina-interior pagina-manicura">
+
+    <!-- ENCABEZADO -->
+    <div class="inicio-encabezado">
+        <a class="inicio-marca" href="PAGINA_PRINCIPAL.html">
+            <img src="IMAGENES/LOGO.jpg" alt="Logo AURA SPA & RELAX">
+        </a>
+
+        <div class="inicio-identidad">
+            <p class="marca">AURA SPA &amp; RELAX</p>
+            <p>Belleza, Relajación y Bienestar</p>
+        </div>
+    </div>
+
+    <!-- MENU DE NAVEGACION -->
+    <div class="inicio-navegacion">
+        <button class="inicio-menu-boton" type="button"
+                data-menu-toggle aria-expanded="false"
+                aria-controls="menuPrincipal">
+            ☰ Menú
+        </button>
+
+        <nav class="inicio-menu" id="menuPrincipal" data-menu>
+            <a href="PAGINA_PRINCIPAL.html">Inicio</a>
+            <a href="MASAJES.html">Masajes</a>
+            <a href="CIRCUITOS_DE_SPA.html">Circuitos de Spa</a>
+            <a class="activo" aria-current="page" href="MANICURA_Y_PEDICURA.html">Manicura y Pedicura</a>
+            <a href="AFEITADO_Y_DEPILACIÓN.html">Afeitado y Depilación</a>
+            <a href="AROMATERAPIA.html">Aromaterapia</a>
+            <a href="COSMÉTICOS.html">Cosméticos</a>
+            <a href="CUIDADO_DE_LA_PIEL.html">Cuidado de la Piel</a>
+            <a href="EQUIPO_DE_SPA_Y_SALÓN.html">Equipo de Spa</a>
+            <a href="GALERIA.html">Galería</a>
+            <a href="BLOG.html">Blog</a>
+            <a href="PAQUETES_DE_SPA.html">Paquetes de Spa</a>
+            <a href="PROMOCIONES.html">Promociones</a>
+            <a href="FORMULARIO.html">Contacto y reservas</a>
+        </nav>
+    </div>
+
+    <main class="manicura-contenido">
+
+        <!-- PORTADA -->
+        <section class="manicura-portada">
+            <div class="manicura-portada-texto">
+                <span class="manicura-etiqueta">Cuidado y belleza</span>
+                <h1>Manicura y Pedicura</h1>
+
+                <p>
+                    Dedica un momento al cuidado de tus manos y pies.
+                    En AURA SPA & RELAX ofrecemos servicios pensados
+                    para brindar una experiencia agradable y especial.
+                </p>
+
+                <a href="#serviciosManicura" class="manicura-boton-principal">
+                    Conocer servicios
+                </a>
+            </div>
+
+            <div class="manicura-portada-imagen">
+                <img src="IMAGENES/MANICURA_PEDICURA.jpg"
+                     alt="Experiencia de cuidado en un salón de belleza">
+            </div>
+        </section>
+
+        <!-- INTRODUCCION -->
+        <section class="manicura-introduccion">
+            <h2>Un momento para ti</h2>
+            <p>
+                El cuidado de las uñas forma parte de una rutina de
+                bienestar personal. Conoce nuestras alternativas de
+                manicura y pedicura, desde servicios clásicos hasta
+                experiencias de spa.
+            </p>
+        </section>
+
+        <!-- CARRUSEL DE SERVICIOS -->
+        <section class="manicura-servicios" id="serviciosManicura">
+
+            <div class="manicura-titulo-seccion">
+                <span>Nuestros tratamientos</span>
+                <h2>Elige tu servicio favorito</h2>
+                <p>
+                    Desliza las tarjetas o utiliza las flechas para
+                    conocer nuestras opciones.
+                </p>
+            </div>
+
+            <div class="manicura-carrusel">
+
+                <button class="manicura-flecha manicura-anterior"
+                        type="button"
+                        data-carrusel-anterior
+                        aria-label="Ver servicio anterior">
+                    &#10094;
+                </button>
+
+                <div class="manicura-ventana">
+                    <div class="manicura-grid" id="carruselServicios">
+
+                        <!-- SERVICIO 1 -->
+                        <article class="manicura-tarjeta">
+                            <img src="IMAGENES/MANICURA_CLASICA.jpg"
+                                 alt="Servicio de manicura clásica">
+
+                            <div class="manicura-tarjeta-contenido">
+                                <span class="manicura-categoria">MANICURA</span>
+                                <h3>Manicura clásica</h3>
+
+                                <p>
+                                    Limpieza, limado y cuidado básico
+                                    de las uñas para mantener una
+                                    apariencia ordenada.
+                                </p>
+
+                                <button type="button" data-servicio="clasica">
+                                    Conocer más
+                                </button>
+                            </div>
+                        </article>
+
+                        <!-- SERVICIO 2 -->
+                        <article class="manicura-tarjeta">
+                            <img src="IMAGENES/MANICURA_DISEÑO.jpg"
+                                 alt="Diseño y decoración de uñas">
+
+                            <div class="manicura-tarjeta-contenido">
+                                <span class="manicura-categoria">MANICURA</span>
+                                <h3>Diseño de uñas</h3>
+
+                                <p>
+                                    Aplicación de color y decoración
+                                    con diseños personalizados para
+                                    darle estilo a tus uñas.
+                                </p>
+
+                                <button type="button" data-servicio="diseno">
+                                    Conocer más
+                                </button>
+                            </div>
+                        </article>
+
+                        <!-- SERVICIO 3 -->
+                        <article class="manicura-tarjeta">
+                            <img src="IMAGENES/CUIDADO_UÑAS.jpg"
+                                 alt="Cuidado y preparación de uñas">
+
+                            <div class="manicura-tarjeta-contenido">
+                                <span class="manicura-categoria">MANICURA</span>
+                                <h3>Cuidado de uñas</h3>
+
+                                <p>
+                                    Atención básica de uñas y cutículas,
+                                    con limado y preparación de las manos.
+                                </p>
+
+                                <button type="button" data-servicio="cuidado">
+                                    Conocer más
+                                </button>
+                            </div>
+                        </article>
+
+                        <!-- SERVICIO 4 -->
+                        <article class="manicura-tarjeta">
+                            <img src="IMAGENES/PEDICURA_SPA.jpg"
+                                 alt="Servicio de pedicura spa">
+
+                            <div class="manicura-tarjeta-contenido">
+                                <span class="manicura-categoria">PEDICURA</span>
+                                <h3>Pedicura Spa</h3>
+
+                                <p>
+                                    Limpieza, cuidado de uñas,
+                                    hidratación y atención especial
+                                    para tus pies.
+                                </p>
+
+                                <button type="button" data-servicio="pedicura">
+                                    Conocer más
+                                </button>
+                            </div>
+                        </article>
+
+                    </div>
+                </div>
+
+                <button class="manicura-flecha manicura-siguiente"
+                        type="button"
+                        data-carrusel-siguiente
+                        aria-label="Ver siguiente servicio">
+                    &#10095;
+                </button>
+
+            </div>
+        </section>
+
+        <!-- DETALLE DEL SERVICIO -->
+        <section class="manicura-selector" id="detalleServicio">
+
+            <div class="manicura-titulo-seccion">
+                <span>Información del tratamiento</span>
+                <h2>Conoce los detalles</h2>
+                <p>
+                    Aquí encontrarás la información del servicio
+                    que hayas seleccionado.
+                </p>
+            </div>
+
+            <div class="manicura-detalle">
+
+                <span class="manicura-detalle-etiqueta">
+                    SERVICIO SELECCIONADO
+                </span>
+
+                <h3 id="nombreServicio">Manicura clásica</h3>
+
+                <p id="descripcionServicio">
+                    Limpieza, limado y cuidado básico de las uñas.
+                </p>
+
+                <div class="manicura-datos">
+
+                    <div>
+                        <span>Tipo de servicio</span>
+                        <strong id="tipoServicio">Manicura</strong>
+                    </div>
+
+                    <div>
+                        <span>Duración aproximada</span>
+                        <strong id="duracionServicio">30 minutos</strong>
+                    </div>
+
+                    <div>
+                        <span>Precio</span>
+                        <strong id="precioServicio">S/ 35.00</strong>
+                    </div>
+
+                </div>
+
+                <p id="mensajeServicio" class="manicura-mensaje">
+                    Has seleccionado manicura clásica.
+                </p>
+
+                <a href="FORMULARIO.html" class="manicura-boton-principal">
+                    Ir a reservas
+                </a>
+
+            </div>
+        </section>
+
+        <!-- RECOMENDACIONES -->
+        <section class="manicura-recomendaciones">
+
+            <div class="manicura-titulo-seccion">
+                <span>Cuida tus manos y pies</span>
+                <h2>Recomendaciones</h2>
+            </div>
+
+            <div class="manicura-recomendaciones-grid">
+
+                <article>
+                    <h3>Hidratación</h3>
+                    <p>
+                        Utiliza crema hidratante para mantener la
+                        piel de manos y pies cuidada.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Higiene</h3>
+                    <p>
+                        Mantén limpias tus uñas y procura utilizar
+                        herramientas adecuadamente higienizadas.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Cuidado diario</h3>
+                    <p>
+                        Evita manipular o retirar las cutículas y
+                        presta atención a cualquier molestia.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- INVITACION FINAL -->
+        <section class="manicura-final">
+            <div class="manicura-final-tarjeta">
+                <span>UNA EXPERIENCIA PARA TI</span>
+
+                <h2>Regálate un momento de cuidado</h2>
+
+                <p>
+                    Elige tu servicio favorito y consulta por una
+                    atención en AURA SPA & RELAX.
+                </p>
+
+                <a href="FORMULARIO.html" class="manicura-boton-principal">
+                    Contactar y reservar
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- PIE DE PAGINA -->
+    <footer class="manicura-footer">
+        <p>AURA SPA &amp; RELAX | Belleza, Relajación y Bienestar</p>
+        <p>© 2026 AURA SPA &amp; RELAX. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>

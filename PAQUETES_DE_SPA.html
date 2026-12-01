@@ -1,0 +1,265 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paquetes de Spa | AURA SPA & RELAX</title>
+
+    <link rel="stylesheet" href="estilos.css">
+
+    <script src="JS/utilidades.js" defer></script>
+    <script src="JS/principal.js" defer></script>
+    <script src="JS/paquetes.js" defer></script>
+</head>
+
+<body class="pagina-interior pagina-paquetes">
+
+    <!-- ENCABEZADO -->
+    <div class="inicio-encabezado">
+        <a class="inicio-marca" href="PAGINA_PRINCIPAL.html">
+            <img src="IMAGENES/LOGO.jpg" alt="Logo AURA SPA & RELAX">
+        </a>
+
+        <div class="inicio-identidad">
+            <p class="marca">AURA SPA &amp; RELAX</p>
+            <p>Belleza, Relajación y Bienestar</p>
+        </div>
+    </div>
+
+    <!-- MENU DE NAVEGACION -->
+    <div class="inicio-navegacion">
+        <button class="inicio-menu-boton" type="button"
+                data-menu-toggle aria-expanded="false"
+                aria-controls="menuPrincipal">
+            ☰ Menú
+        </button>
+
+        <nav class="inicio-menu" id="menuPrincipal" data-menu>
+            <a href="PAGINA_PRINCIPAL.html">Inicio</a>
+            <a href="MASAJES.html">Masajes</a>
+            <a href="CIRCUITOS_DE_SPA.html">Circuitos de Spa</a>
+            <a href="MANICURA_Y_PEDICURA.html">Manicura y Pedicura</a>
+            <a href="AFEITADO_Y_DEPILACIÓN.html">Afeitado y Depilación</a>
+            <a href="AROMATERAPIA.html">Aromaterapia</a>
+            <a href="COSMÉTICOS.html">Cosméticos</a>
+            <a href="CUIDADO_DE_LA_PIEL.html">Cuidado de la Piel</a>
+            <a href="EQUIPO_DE_SPA_Y_SALÓN.html">Equipo de Spa</a>
+            <a href="GALERIA.html">Galería</a>
+            <a href="BLOG.html">Blog</a>
+            <a class="activo" aria-current="page" href="PAQUETES_DE_SPA.html">Paquetes de Spa</a>
+            <a href="PROMOCIONES.html">Promociones</a>
+            <a href="FORMULARIO.html">Contacto y reservas</a>
+        </nav>
+    </div>
+
+    <!-- PORTADA -->
+    <section class="paquetes-banner">
+        <div class="paquetes-banner-contenido">
+            <p class="paquetes-etiqueta">AURA SPA &amp; RELAX</p>
+
+            <h1>PAQUETES DE SPA</h1>
+
+            <h2>Experiencias especiales para disfrutar de bienestar y relajación</h2>
+
+            <p>
+                Descubre nuestros paquetes diseñados para consentirte,
+                relajarte y disfrutar de momentos especiales.
+            </p>
+
+            <a href="#nuestrosPaquetes" class="paquetes-boton-principal">
+                Conocer paquetes
+            </a>
+        </div>
+
+        <div class="paquetes-banner-imagen">
+            <img src="IMAGENES/BANNER_PAQUETES.jpg"
+                 alt="Ambiente relajante de AURA SPA">
+        </div>
+    </section>
+
+    <!-- PRESENTACION -->
+    <section class="paquetes-presentacion">
+        <p class="paquetes-etiqueta">DESCUBRE NUESTRAS EXPERIENCIAS</p>
+
+        <h2 id="nuestrosPaquetes">Nuestros Paquetes</h2>
+
+        <p>
+            Hemos preparado diferentes experiencias para que puedas
+            elegir la que mejor se adapte a tus momentos de descanso.
+        </p>
+    </section>
+
+    <!-- TARJETAS DE PAQUETES -->
+    <section class="paquetes-contenedor">
+
+        <!-- PAQUETE 1 -->
+        <article class="paquetes-tarjeta">
+            <img src="IMAGENES/PAQUETE_RELAX.jpg"
+                 alt="Masaje relajante y aromaterapia">
+
+            <div class="paquetes-tarjeta-contenido">
+                <h3>Relax Total</h3>
+
+                <p class="paquetes-subtitulo">Masaje y aromaterapia</p>
+
+                <p class="paquetes-descripcion">
+                    Libera el estrés y disfruta de una experiencia
+                    relajante con nuestros tratamientos especiales.
+                </p>
+
+                <div class="paquetes-datos">
+                    <span>◷ 60 min</span>
+                    <span>S/ 90</span>
+                </div>
+
+                <button class="paquetes-boton"
+                        type="button"
+                        data-paquete="relax">
+                    Conocer más
+                </button>
+            </div>
+        </article>
+
+        <!-- PAQUETE 2 -->
+        <article class="paquetes-tarjeta">
+            <img src="IMAGENES/PAQUETE_BIENESTAR.jpg"
+                 alt="Tratamiento facial y corporal">
+
+            <div class="paquetes-tarjeta-contenido">
+                <h3>Día de Bienestar</h3>
+
+                <p class="paquetes-subtitulo">Cuidado facial y corporal</p>
+
+                <p class="paquetes-descripcion">
+                    Disfruta de un momento especial con tratamientos
+                    dedicados al cuidado facial y corporal.
+                </p>
+
+                <div class="paquetes-datos">
+                    <span>◷ 90 min</span>
+                    <span>S/ 120</span>
+                </div>
+
+                <button class="paquetes-boton"
+                        type="button"
+                        data-paquete="bienestar">
+                    Conocer más
+                </button>
+            </div>
+        </article>
+
+        <!-- PAQUETE 3 -->
+        <article class="paquetes-tarjeta">
+            <img src="IMAGENES/PAQUETE_BELLEZA.jpg"
+                 alt="Servicio de manicura y pedicura">
+
+            <div class="paquetes-tarjeta-contenido">
+                <h3>Belleza Completa</h3>
+
+                <p class="paquetes-subtitulo">Manicura y pedicura</p>
+
+                <p class="paquetes-descripcion">
+                    Dedica tiempo al cuidado de tus manos y pies
+                    con nuestros servicios de belleza.
+                </p>
+
+                <div class="paquetes-datos">
+                    <span>◷ 90 min</span>
+                    <span>S/ 100</span>
+                </div>
+
+                <button class="paquetes-boton"
+                        type="button"
+                        data-paquete="belleza">
+                    Conocer más
+                </button>
+            </div>
+        </article>
+
+        <!-- PAQUETE 4 -->
+        <article class="paquetes-tarjeta">
+            <img src="IMAGENES/PAQUETE_PREMIUM.jpg"
+                 alt="Experiencia premium de spa">
+
+            <div class="paquetes-tarjeta-contenido">
+                <h3>Experiencia Premium</h3>
+
+                <p class="paquetes-subtitulo">Una experiencia integral</p>
+
+                <p class="paquetes-descripcion">
+                    Disfruta de una experiencia completa que reúne
+                    diferentes servicios para tu bienestar.
+                </p>
+
+                <div class="paquetes-datos">
+                    <span>◷ 120 min</span>
+                    <span>S/ 150</span>
+                </div>
+
+                <button class="paquetes-boton"
+                        type="button"
+                        data-paquete="premium">
+                    Conocer más
+                </button>
+            </div>
+        </article>
+
+    </section>
+
+    <!-- INFORMACION DINAMICA -->
+    <section class="paquetes-detalle" id="detallePaquete" aria-live="polite">
+
+        <h2 id="detalleTitulo">Conoce nuestros paquetes</h2>
+
+        <p id="detalleDescripcion">
+            Selecciona el botón «Conocer más» de cualquiera de
+            nuestras experiencias para descubrir sus beneficios.
+        </p>
+
+        <div id="detalleServicios" class="paquetes-servicios">
+            <p>Elige un paquete para visualizar sus servicios.</p>
+        </div>
+
+        <div class="paquetes-detalle-precio">
+            <span id="detalleDuracion">Duración: por seleccionar</span>
+            <strong id="detallePrecio">Precio: por seleccionar</strong>
+        </div>
+
+        <a href="FORMULARIO.html" class="paquetes-boton-reserva">
+            Reservar este paquete
+        </a>
+
+    </section>
+
+    <!-- INVITACION A RESERVAR -->
+    <section class="paquetes-final">
+        <div class="paquetes-final-texto">
+            <h2>Regálate un momento de bienestar</h2>
+
+            <p>
+                Reserva tu paquete favorito y disfruta de una
+                experiencia especial en AURA SPA &amp; RELAX.
+            </p>
+        </div>
+
+        <a href="FORMULARIO.html" class="paquetes-boton-principal">
+            Contactar y reservar
+        </a>
+    </section>
+
+    <!-- PIE DE PAGINA -->
+    <footer class="paquetes-footer">
+        <div>
+            <strong>AURA SPA &amp; RELAX</strong>
+            <span>Belleza, Relajación y Bienestar</span>
+        </div>
+
+        <p>
+            © 2026 AURA SPA &amp; RELAX.
+            Todos los derechos reservados.
+        </p>
+    </footer>
+
+</body>
+</html>

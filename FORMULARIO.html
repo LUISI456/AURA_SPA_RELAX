@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <title>Contacto y Reservas - AURA SPA &amp; RELAX</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Reserva tu cita o contacta con AURA SPA & RELAX.">
+    <link href="estilos.css" rel="stylesheet" type="text/css">
+</head>
+
+<body class="pagina-interior">
+
+    <!-- ENCABEZADO -->
+    <div class="inicio-encabezado">
+
+        <a class="inicio-marca" href="PAGINA_PRINCIPAL.html">
+            <img src="IMAGENES/LOGO.jpg" alt="Logo AURA SPA & RELAX">
+        </a>
+
+        <div class="inicio-identidad">
+            <p class="marca">AURA SPA &amp; RELAX</p>
+            <p>Belleza, Relajación y Bienestar</p>
+        </div>
+
+    </div>
+
+    <!-- MENÚ DE NAVEGACIÓN -->
+    <div class="inicio-navegacion">
+
+        <button class="inicio-menu-boton"
+                type="button"
+                data-menu-toggle
+                aria-expanded="false"
+                aria-controls="menuPrincipal">
+            ☰ Menú
+        </button>
+
+        <nav class="inicio-menu" id="menuPrincipal" data-menu>
+
+            <a href="PAGINA_PRINCIPAL.html">Inicio</a>
+            <a href="MASAJES.html">Masajes</a>
+            <a href="CIRCUITOS_DE_SPA.html">Circuitos de Spa</a>
+            <a href="MANICURA_Y_PEDICURA.html">Manicura y Pedicura</a>
+            <a href="AFEITADO_Y_DEPILACIÓN.html">Afeitado y Depilación</a>
+            <a href="AROMATERAPIA.html">Aromaterapia</a>
+            <a href="COSMÉTICOS.html">Cosméticos</a>
+            <a href="CUIDADO_DE_LA_PIEL.html">Cuidado de la Piel</a>
+            <a href="EQUIPO_DE_SPA_Y_SALÓN.html">Equipo de Spa</a>
+            <a href="GALERIA.html">Galería</a>
+            <a href="BLOG.html">Blog</a>
+            <a href="PAQUETES_DE_SPA.html">Paquetes de Spa</a>
+            <a href="PROMOCIONES.html">Promociones</a>
+
+            <a aria-current="page" class="activo" href="FORMULARIO.html">
+                Contacto y reservas
+            </a>
+
+        </nav>
+
+    </div>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <div class="reserva-ambiente">
+
+        <!-- PRESENTACIÓN -->
+        <div class="reserva-presentacion" id="planificar">
+
+            <h1 class="centrado">Estamos aquí para atenderte</h1>
+
+            <p class="centrado">
+                <b>TU BIENESTAR, NUESTRA PRIORIDAD</b>
+            </p>
+
+            <p class="centrado">
+                En AURA SPA &amp; RELAX queremos ofrecerte una experiencia
+                especial. Selecciona una de las siguientes opciones
+                para comunicarte con nosotros.
+            </p>
+
+        </div>
+
+        <!-- RESULTADO DE LA RESERVA -->
+        <div class="reserva-resultado"
+             id="solicitud"
+             hidden
+             tabindex="-1">
+
+            <h2>¡Solicitud registrada!</h2>
+
+            <p id="resultadoReserva" aria-live="polite"></p>
+
+            <p>
+                Tu solicitud quedó guardada en este navegador.
+                Nuestro equipo deberá confirmar la disponibilidad de la cita.
+            </p>
+
+            <a class="blog-boton" href="#reserva">
+                Volver a reservas
+            </a>
+
+        </div>
+
+        <!-- OPCIONES DE FORMULARIOS -->
+        <div class="opciones-formulario">
+
+            <div class="reserva-panel-intro">
+
+                <p class="inicio-etiqueta">AURA SPA &amp; RELAX</p>
+
+                <h2>¿Cómo podemos ayudarte?</h2>
+
+                <p>
+                    Selecciona el formulario que deseas utilizar.
+                </p>
+
+            </div>
+
+            <!-- FORMULARIO DE RESERVAS -->
+            <details class="reserva-desplegable" id="reserva">
+
+                <summary class="reserva-portada">
+
+                    <img src="IMAGENES/BLOG_MOMENTO.jpg"
+                         alt="Sala de masajes preparada para relajarse">
+
+                    <span class="reserva-portada-contenido">
+
+                        <span class="reserva-etiqueta">
+                            AGENDA TU EXPERIENCIA
+                        </span>
+
+                        <span class="reserva-portada-titulo">
+                            Reservar una cita
+                        </span>
+
+                        <span class="reserva-portada-texto">
+                            Selecciona tu servicio, fecha y hora preferida.
+                        </span>
+
+                        <span class="reserva-abrir">
+                            Abrir formulario de reservas →
+                        </span>
+
+                        <span class="reserva-cerrar">
+                            Cerrar formulario ↑
+                        </span>
+
+                    </span>
+
+                </summary>
+
+                <div class="reserva-panel">
+
+                    <div class="reserva-panel-intro">
+
+                        <p class="inicio-etiqueta">
+                            TU EXPERIENCIA, A TU MEDIDA
+                        </p>
+
+                        <h2>Solicita tu cita</h2>
+
+                        <p>
+                            Completa tus datos y selecciona el servicio
+                            que te interesa.
+                        </p>
+
+                    </div>
+
+                    <form id="formularioReserva"
+                          class="reserva-formulario">
+
+                        <div class="formulario-grid">
+
+                            <div class="campo">
+
+                                <label for="nombre">
+                                    Nombre completo *
+                                </label>
+
+                                <input type="text"
+                                       id="nombre"
+                                       name="nombre"
+                                       minlength="3"
+                                       autocomplete="name"
+                                       placeholder="Ej. Ana López"
+                                       required>
+
+                            </div>
+
+                            <div class="campo">
+
+                                <label for="celular">
+                                    Número de celular *
+                                </label>
+
+                                <input type="tel"
+                                       id="celular"
+                                       name="celular"
+                                       pattern="[0-9]{9}"
+                                       maxlength="9"
+                                       autocomplete="tel"
+                                       placeholder="Ej. 987654321"
+                                       title="Ingresa 9 dígitos sin espacios"
+                                       required>
+
+                            </div>
+
+                            <div class="campo">
+
+                                <label for="correo">
+                                    Correo electrónico
+                                </label>
+
+                                <input type="email"
+                                       id="correo"
+                                       name="correo"
+                                       autocomplete="email"
+                                       placeholder="Ej. tu@correo.com">
+
+                            </div>
+
+                            <!-- CATEGORÍA -->
+                            <div class="campo">
+
+                                <label for="categoriaServicio">
+                                    Tipo de experiencia *
+                                </label>
+
+                                <select id="categoriaServicio"
+                                        name="categoriaServicio"
+                                        required>
+
+                                    <option value="">
+                                        Selecciona una categoría
+                                    </option>
+
+                                    <option value="Servicio">
+                                        Servicios
+                                    </option>
+
+                                    <option value="Paquete">
+                                        Paquetes de Spa
+                                    </option>
+
+                                    <option value="Promoción">
+                                        Promociones
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+                            <!-- SERVICIO -->
+                            <div class="campo">
+
+                                <label for="servicio">
+                                    Experiencia que deseas *
+                                </label>
+
+                                <select id="servicio"
+                                        name="servicio"
+                                        required
+                                        disabled>
+
+                                    <option value="">
+                                        Primero selecciona una categoría
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+                            <!-- ORDENAMIENTO -->
+                            <div class="campo">
+
+                                <label for="ordenarCatalogo">
+                                    Ordenar experiencias
+                                </label>
+
+                                <select id="ordenarCatalogo">
+
+                                    <option value="original">
+                                        Orden original
+                                    </option>
+
+                                    <option value="menor">
+                                        Precio: menor a mayor
+                                    </option>
+
+                                    <option value="mayor">
+                                        Precio: mayor a menor
+                                    </option>
+
+                                    <option value="nombre">
+                                        Nombre: A - Z
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+                            <!-- RESUMEN DE PRECIO -->
+                            <div class="campo campo-completo">
+
+                                <div class="resumen-precio"
+                                     id="resumenPrecio"
+                                     aria-live="polite">
+
+                                    <h3>Resumen de tu experiencia</h3>
+
+                                    <p>
+                                        Selecciona una experiencia para
+                                        consultar su precio.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                            <div class="campo">
+
+                                <label for="fecha">
+                                    Fecha preferida *
+                                </label>
+
+                                <input type="date"
+                                       id="fecha"
+                                       name="fecha"
+                                       required>
+
+                            </div>
+
+                            <div class="campo">
+
+                                <label for="hora">
+                                    Hora preferida *
+                                </label>
+
+                                <select id="hora" name="hora" required>
+
+                                    <option value="">
+                                        Selecciona una hora
+                                    </option>
+
+                                    <option value="09:00 a.m.">09:00 a.m.</option>
+                                    <option value="10:00 a.m.">10:00 a.m.</option>
+                                    <option value="11:00 a.m.">11:00 a.m.</option>
+                                    <option value="12:00 p.m.">12:00 p.m.</option>
+                                    <option value="02:00 p.m.">02:00 p.m.</option>
+                                    <option value="03:00 p.m.">03:00 p.m.</option>
+                                    <option value="04:00 p.m.">04:00 p.m.</option>
+                                    <option value="05:00 p.m.">05:00 p.m.</option>
+                                    <option value="06:00 p.m.">06:00 p.m.</option>
+
+                                </select>
+
+                            </div>
+
+                            <div class="campo">
+
+                                <label for="personas">
+                                    Número de personas *
+                                </label>
+
+                                <select id="personas"
+                                        name="personas"
+                                        required>
+
+                                    <option value="">
+                                        Selecciona una cantidad
+                                    </option>
+
+                                    <option value="1">1 persona</option>
+                                    <option value="2">2 personas</option>
+                                    <option value="3">3 personas</option>
+                                    <option value="4">4 personas</option>
+
+                                </select>
+
+                            </div>
+
+                            <div class="campo campo-completo">
+
+                                <label for="comentarios">
+                                    Comentarios adicionales
+                                </label>
+
+                                <textarea id="comentarios"
+                                          name="comentarios"
+                                          rows="5"
+                                          placeholder="Cuéntanos si tienes algún requerimiento especial..."></textarea>
+
+                            </div>
+
+                        </div>
+
+                        <input type="submit"
+                               value="AGENDAR CITA →">
+
+                        <p class="aviso-reserva">
+                            Tu solicitud se registrará en este navegador.
+                            La disponibilidad y confirmación de la cita
+                            deberán coordinarse con nuestro equipo.
+                        </p>
+
+                    </form>
+
+                </div>
+
+            </details>
+
+            <!-- FORMULARIO DE CONTACTO -->
+            <details class="reserva-desplegable" id="contacto">
+
+                <summary class="reserva-portada">
+
+                    <img src="IMAGENES/SPA.jpg"
+                         alt="Ambiente de atención de AURA SPA">
+
+                    <span class="reserva-portada-contenido">
+
+                        <span class="reserva-etiqueta">
+                            ESTAMOS PARA AYUDARTE
+                        </span>
+
+                        <span class="reserva-portada-titulo">
+                            Contactar con nosotros
+                        </span>
+
+                        <span class="reserva-portada-texto">
+                            Envíanos tus preguntas, consultas o comentarios.
+                        </span>
+
+                        <span class="reserva-abrir">
+                            Abrir formulario de contacto →
+                        </span>
+
+                        <span class="reserva-cerrar">
+                            Cerrar formulario ↑
+                        </span>
+
+                    </span>
+
+                </summary>
+
+                <div class="reserva-panel">
+
+                    <div class="reserva-panel-intro">
+
+                        <p class="inicio-etiqueta">
+                            ESTAMOS PARA AYUDARTE
+                        </p>
+
+                        <h2>Envíanos un mensaje</h2>
+
+                        <p>
+                            Completa los siguientes campos para
+                            comunicarte con nosotros.
+                        </p>
+
+                    </div>
+
+                    <form id="formularioContacto"
+                          class="reserva-formulario">
+
+                        <div class="formulario-grid">
+
+                            <div class="campo">
+
+                                <label for="contactoNombre">
+                                    Nombre completo *
+                                </label>
+
+                                <input type="text"
+                                       id="contactoNombre"
+                                       minlength="3"
+                                       required
+                                       placeholder="Ingresa tu nombre">
+
+                            </div>
+
+                            <div class="campo">
+
+                                <label for="contactoCorreo">
+                                    Correo electrónico *
+                                </label>
+
+                                <input type="email"
+                                       id="contactoCorreo"
+                                       required
+                                       placeholder="Ej. tu@correo.com">
+
+                            </div>
+
+                            <div class="campo campo-completo">
+
+                                <label for="asunto">
+                                    Asunto *
+                                </label>
+
+                                <select id="asunto" required>
+
+                                    <option value="">
+                                        Selecciona un asunto
+                                    </option>
+
+                                    <option>Consulta sobre servicios</option>
+                                    <option>Información sobre precios</option>
+                                    <option>Consulta sobre promociones</option>
+                                    <option>Información sobre paquetes</option>
+                                    <option>Otro motivo</option>
+
+                                </select>
+
+                            </div>
+
+                            <div class="campo campo-completo">
+
+                                <label for="mensaje">
+                                    Tu mensaje *
+                                </label>
+
+                                <textarea id="mensaje"
+                                          rows="5"
+                                          placeholder="Escribe tu consulta..."
+                                          required></textarea>
+
+                            </div>
+
+                        </div>
+
+                        <input type="submit"
+                               value="ENVIAR MENSAJE →">
+
+                    </form>
+
+                    <p id="resultadoContacto" aria-live="polite"></p>
+
+                </div>
+
+            </details>
+
+        </div>
+
+    </div>
+
+    <!-- PIE DE PÁGINA -->
+    <div class="blog-footer">
+
+        <p>© 2026 AURA SPA &amp; RELAX</p>
+
+        <a href="PAGINA_PRINCIPAL.html">Inicio</a>
+        ·
+        <a href="BLOG.html">Blog</a>
+        ·
+        <a href="FORMULARIO.html">Contacto y reservas</a>
+
+    </div>
+
+    <!-- ARCHIVOS JAVASCRIPT -->
+    <script src="JS/utilidades.js" defer></script>
+    <script src="JS/principal.js" defer></script>
+    <script src="JS/servicios.js" defer></script>
+    <script src="JS/formularios.js" defer></script>
+
+</body>
+</html>

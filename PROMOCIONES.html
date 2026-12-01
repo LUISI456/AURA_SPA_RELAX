@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promociones | AURA SPA & RELAX</title>
+    <link rel="stylesheet" href="estilos.css">
+
+    <script src="JS/utilidades.js" defer></script>
+    <script src="JS/principal.js" defer></script>
+    <script src="JS/promociones.js" defer></script>
+</head>
+
+<body>
+
+ <!-- ENCABEZADO -->
+ <div class="inicio-encabezado">
+
+        <a class="inicio-marca" href="PAGINA_PRINCIPAL.html">
+            <img src="IMAGENES/LOGO.jpg" alt="Logo AURA SPA & RELAX">
+        </a>
+
+        <div class="inicio-identidad">
+            <p class="marca">AURA SPA &amp; RELAX</p>
+            <p>Belleza, Relajación y Bienestar</p>
+        </div>
+
+    </div>
+
+        <!-- MENU DE NAVEGACION -->
+        <div class="inicio-navegacion">
+            <button class="inicio-menu-boton" type="button"
+                    data-menu-toggle aria-expanded="false"
+                    aria-controls="menuPrincipal">
+                ☰ Menú
+            </button>
+
+            <nav class="inicio-menu" id="menuPrincipal" data-menu>
+                <a href="PAGINA_PRINCIPAL.html">Inicio</a>
+                <a href="MASAJES.html">Masajes</a>
+                <a href="CIRCUITOS_DE_SPA.html">Circuitos de Spa</a>
+                <a href="MANICURA_Y_PEDICURA.html">Manicura y Pedicura</a>
+                <a href="AFEITADO_Y_DEPILACIÓN.html">Afeitado y Depilación</a>
+                <a href="AROMATERAPIA.html">Aromaterapia</a>
+                <a href="COSMÉTICOS.html">Cosméticos</a>
+                <a href="CUIDADO_DE_LA_PIEL.html">Cuidado de la Piel</a>
+                <a href="EQUIPO_DE_SPA_Y_SALÓN.html">Equipo de Spa</a>
+                <a href="GALERIA.html">Galería</a>
+                <a href="BLOG.html">Blog</a>
+                <a href="PAQUETES_DE_SPA.html">Paquetes de Spa</a>
+                <a href="PROMOCIONES.html" class="activo"
+                   aria-current="page">Promociones</a>
+                <a href="FORMULARIO.html">Contacto y reservas</a>
+            </nav>
+        </div>
+    </header>
+
+
+    <!-- PRESENTACION PRINCIPAL -->
+    <section class="promo-portada">
+        <div class="promo-portada-texto">
+            <span class="promo-etiqueta">OFERTAS ESPECIALES</span>
+
+            <h1>Promociones AURA</h1>
+
+            <p>
+                Descubre nuestras ofertas especiales y disfruta de
+                diferentes experiencias de belleza y bienestar.
+                Elige tu promoción favorita y conoce el descuento.
+            </p>
+
+            <a href="#ofertas" class="promo-boton-principal">
+                Ver promociones
+            </a>
+        </div>
+
+        <div class="promo-portada-imagen">
+            <img src="IMAGENES/PROMOCIONES.jpg"
+                 alt="Ambiente tranquilo y elegante de un spa">
+        </div>
+    </section>
+
+
+    <main>
+
+        <!-- INTRODUCCION -->
+        <section class="promo-introduccion">
+            <span class="promo-subtitulo">OFERTAS PARA TI</span>
+
+            <h2>Un momento especial a un mejor precio</h2>
+
+            <p>
+                En AURA SPA & RELAX queremos que disfrutes de momentos
+                de cuidado personal. Por eso presentamos promociones
+                individuales en algunos de nuestros servicios.
+            </p>
+        </section>
+
+
+        <!-- TARJETAS DE PROMOCIONES -->
+        <section class="promo-seccion" id="ofertas">
+
+            <div class="promo-titulo-seccion">
+                <h2>Nuestras promociones</h2>
+                <p>Selecciona una oferta para consultar su precio final.</p>
+            </div>
+
+            <div class="promo-grid">
+
+                <!-- PROMOCION 1 -->
+                <article class="promo-tarjeta">
+                    <div class="promo-imagen">
+                        <img src="IMAGENES/PROMO_MASAJE.jpg"
+                             alt="Persona recibiendo un masaje relajante">
+                        <span class="promo-descuento">15% OFF</span>
+                    </div>
+
+                    <div class="promo-contenido">
+                        <span class="promo-categoria">MASAJES</span>
+
+                        <h3>Pausa relajante</h3>
+
+                        <p>
+                            Disfruta de una experiencia de masaje
+                            relajante en un ambiente tranquilo.
+                        </p>
+
+                        <p class="promo-precio">
+                            Precio referencial: S/ 90.00
+                        </p>
+
+                        <button type="button" class="promo-boton"
+                                data-promo="relajante">
+                            Ver promoción
+                        </button>
+                    </div>
+                </article>
+
+
+                <!-- PROMOCION 2 -->
+                <article class="promo-tarjeta">
+                    <div class="promo-imagen">
+                        <img src="IMAGENES/PROMO_FACIAL.jpg"
+                             alt="Tratamiento de cuidado facial">
+                        <span class="promo-descuento">20% OFF</span>
+                    </div>
+
+                    <div class="promo-contenido">
+                        <span class="promo-categoria">CUIDADO FACIAL</span>
+
+                        <h3>Renueva tu piel</h3>
+
+                        <p>
+                            Una alternativa de cuidado facial para
+                            disfrutar de una sesión de bienestar.
+                        </p>
+
+                        <p class="promo-precio">
+                            Precio referencial: S/ 120.00
+                        </p>
+
+                        <button type="button" class="promo-boton"
+                                data-promo="facial">
+                            Ver promoción
+                        </button>
+                    </div>
+                </article>
+
+
+                <!-- PROMOCION 3 -->
+                <article class="promo-tarjeta">
+                    <div class="promo-imagen">
+                        <img src="IMAGENES/PROMO_MANICURA.jpg"
+                             alt="Servicio de manicura">
+                        <span class="promo-descuento">10% OFF</span>
+                    </div>
+
+                    <div class="promo-contenido">
+                        <span class="promo-categoria">MANICURA</span>
+
+                        <h3>Manos cuidadas</h3>
+
+                        <p>
+                            Dedica un momento al cuidado y presentación
+                            de tus manos con esta oferta especial.
+                        </p>
+
+                        <p class="promo-precio">
+                            Precio referencial: S/ 55.00
+                        </p>
+
+                        <button type="button" class="promo-boton"
+                                data-promo="manicura">
+                            Ver promoción
+                        </button>
+                    </div>
+                </article>
+
+
+                <!-- PROMOCION 4 -->
+                <article class="promo-tarjeta">
+                    <div class="promo-imagen">
+                        <img src="IMAGENES/PROMO_AROMATERAPIA.jpg"
+                             alt="Aceites y elementos de aromaterapia">
+                        <span class="promo-descuento">12% OFF</span>
+                    </div>
+
+                    <div class="promo-contenido">
+                        <span class="promo-categoria">AROMATERAPIA</span>
+
+                        <h3>Momento aromático</h3>
+
+                        <p>
+                            Disfruta de una experiencia con aromas
+                            seleccionados para crear un ambiente agradable.
+                        </p>
+
+                        <p class="promo-precio">
+                            Precio referencial: S/ 80.00
+                        </p>
+
+                        <button type="button" class="promo-boton"
+                                data-promo="aromaterapia">
+                            Ver promoción
+                        </button>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+
+        <!-- DETALLE INTERACTIVO -->
+        <section class="promo-detalle-seccion" id="detallePromocion">
+
+            <div class="promo-detalle">
+                <span class="promo-subtitulo">DETALLE DE LA OFERTA</span>
+
+                <h2 id="nombrePromo">Pausa relajante</h2>
+
+                <p id="descripcionPromo">
+                    Disfruta de una experiencia de masaje relajante
+                    en un ambiente tranquilo.
+                </p>
+
+                <div class="promo-datos">
+                    <div>
+                        <span>Servicio</span>
+                        <strong id="servicioPromo">Masaje relajante</strong>
+                    </div>
+
+                    <div>
+                        <span>Precio original</span>
+                        <strong id="precioOriginal">S/ 90.00</strong>
+                    </div>
+
+                    <div>
+                        <span>Descuento</span>
+                        <strong id="porcentajePromo">15%</strong>
+                    </div>
+                </div>
+
+                <div class="promo-resultado">
+                    <p>Precio promocional referencial</p>
+
+                    <h3 id="precioFinal">S/ 76.50</h3>
+
+                    <p id="ahorroPromo">
+                        Ahorras S/ 13.50
+                    </p>
+                </div>
+
+                <p class="promo-mensaje" id="mensajePromo" aria-live="polite">
+                    Has seleccionado la promoción de masaje relajante.
+                </p>
+
+                <a href="FORMULARIO.html" class="promo-boton-principal">
+                    Ir a reservas
+                </a>
+            </div>
+
+        </section>
+
+
+        <!-- INFORMACION -->
+        <section class="promo-informacion">
+            <h2>Información de las promociones</h2>
+
+            <p>
+                Los precios y descuentos mostrados son referenciales
+                y forman parte de la demostración académica del sitio.
+                Para conocer la disponibilidad y condiciones de un
+                servicio, consulta la sección de contacto y reservas.
+            </p>
+        </section>
+
+
+        <!-- LLAMADA A LA ACCION -->
+        <section class="promo-final">
+            <h2>Tu momento de bienestar comienza aquí</h2>
+
+            <p>
+                Conoce nuestros servicios y elige la experiencia
+                que más te guste.
+            </p>
+
+            <a href="FORMULARIO.html" class="promo-boton-principal">
+                Contactar y reservar
+            </a>
+        </section>
+
+    </main>
+
+
+    <!-- PIE DE PAGINA -->
+    <footer class="blog-footer">
+        <p>AURA SPA & RELAX</p>
+        <p>Un espacio dedicado a tu bienestar y cuidado personal.</p>
+        <p>&copy; 2026 AURA SPA & RELAX. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
